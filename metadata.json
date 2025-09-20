@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Lab V2",
+  "description": "An advanced AI-powered tool for generating and editing images. Utilize Imagen4 for high-quality image creation and NanoBanana for intuitive, prompt-based image modifications, all within a sleek, futuristic interface.",
+  "requestFramePermissions": []
+}
